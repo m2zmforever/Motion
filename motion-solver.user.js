@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         Motion Solver
-// @namespace    Zm
+// @namespace    black-and-red.space
+// @author       Zm
 // @version      1.0
 // @match        pixelplanet.fun
 // @match        fuckyouarkeros.fun
